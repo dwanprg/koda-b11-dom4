@@ -16,9 +16,9 @@ inputs.forEach(item => {
   iDiv.append(label)
 
   const input = document.createElement("input")
-  input.type = item.type
-  input.name = item.name
-  input.id = item.id
+  input.setAttribute("type", item.type)
+  input.setAttribute("name", item.name)
+  input.setAttribute("id", item.id)
 
   div.append(iDiv, input)
   form.append(div)
@@ -44,10 +44,10 @@ radio.forEach(group => {
 
   group.opt.forEach(([id, value, text]) => {
     const input = document.createElement("input")
-    input.type = "radio"
-    input.name = group.name
-    input.id = id
-    input.value = value
+    input.setAttribute("type", "radio")
+    input.setAttribute("name", group.name)
+    input.setAttribute("id", id)
+    input.setAttribute("value", value)
 
     const label = document.createElement("label")
     label.setAttribute("for", id)
@@ -78,10 +78,10 @@ const merk = [[
 merk.forEach(([id, value, text]) => {
   const mDiv = document.createElement("div")
   const cb = document.createElement("input")
-  cb.type = "checkbox"
-  cb.name = "merk"
-  cb.id = id
-  cb.value = value
+  cb.setAttribute("type", "checkbox")
+  cb.setAttribute("name", "merk")
+  cb.setAttribute("id", id)
+  cb.setAttribute("value", value)
 
   const label = document.createElement("label")
   label.setAttribute("for", id)
@@ -96,11 +96,11 @@ form.append(cDiv)
 //button
 const bDiv = document.createElement("div")
 const bSubmit = document.createElement("button")
-bSubmit.type = "submit"
+bSubmit.setAttribute("type", "submit")
 bSubmit.textContent = "Submit"
 
 const bReset = document.createElement("button")
-bReset.type = "reset"
+bReset.setAttribute("type", "reset")
 bReset.textContent = "Reset"
 
 bDiv.append(bSubmit, bReset)
