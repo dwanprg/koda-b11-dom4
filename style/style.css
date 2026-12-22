@@ -1,0 +1,9 @@
+form>div {
+  margin-bottom: 15px;
+}
+
+button {
+  cursor: pointer;
+  margin: 5px;
+  padding: 3px 6px;
+}
